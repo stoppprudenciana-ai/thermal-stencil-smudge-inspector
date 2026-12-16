@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thermal Stencil Smudge Inspector (203/300 DPI) &amp; Procreate Tracing Cost Calculator</title>
+<meta name="description" content="Open-source 203 vs 300 DPI Spirit thermal carbon wax smudge area calculator, 3mm chamfer hollowing formula, and tattoo artist unpaid Procreate tracing time-loss estimator.">
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Thermal Stencil Smudge Inspector & Procreate Tracing Loss Calculator","url":"https://stoppprudenciana-ai.github.io/thermal-stencil-smudge-inspector/","applicationCategory":"DesignApplication","operatingSystem":"All","license":"https://opensource.org/licenses/MIT","isBasedOn":"https://www.tattoostencilmakerai.com/thermal-stencil-smudge-checker","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Open-source 203 vs 300 DPI Spirit thermal wax pooling area formula inspector, 3mm chamfer hollowing calculator, and tattoo artist unpaid Procreate tracing time-loss estimator."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do heavy black cover-up tattoo stencils melt and smear 4-ply Spirit carbon paper?","acceptedAnswer":{"@type":"Answer","text":"At 203 DPI (41,209 dots/in²) and 300 DPI (90,000 dots/in²), contiguous dark cavities wider than 4.0 mm saturate the 1-bit thermal bar and pool molten purple hectograph wax. Applying a 3.0 mm chamfer hollowing ring drops thermal bar duty cycle by 63%-79% while locking outer registration edges."}},{"@type":"Question","name":"How much billable studio revenue does manual Procreate stencil tracing cost per year?","acceptedAnswer":{"@type":"Answer","text":"An artist tracing 5 realism or cover-up pieces per week for 105 minutes each spends 438 unpaid evening hours annually — worth $65,000+ at a $150/hr chair rate — compared to ~30 seconds per piece with reference-locked 1-bit extraction."}}]}]}</script>
+</head><body><div class="wrap">
+<nav class="nav">
+  <a href="./index.html"><strong>Smudge &amp; Prep Cost Inspector</strong></a>
+  <a href="./cover-up-3mm-chamfer-hollowing.html">Cover-Up 3mm Hollowing Physics</a>
+  <a href="./procreate-tracing-cost-benchmark.html">Procreate Tracing Economics</a>
+  <a href="https://www.tattoostencilmakerai.com/thermal-stencil-smudge-checker">Upload &amp; Check Your Stencil Live &rarr;</a>
+</nav>
+<span class="pill">MIT Open-Source Tattoo Hardware Lab &middot; WebApplication</span>
+<h1>203 vs 300 DPI Thermal Stencil Smudge Inspector &amp; Procreate Prep-Time Calculator</h1>
+<p>Diagnose why heavy black cover-ups, pet noses, and dense realism shadows melt 4-ply Spirit purple carbon wax on <strong>203 DPI (41,209 dots/in&sup2;)</strong> and <strong>300 DPI (90,000 dots/in&sup2;)</strong> thermal printheads — and quantify annual studio chair revenue lost to unpaid manual iPad tracing.</p>
+
+<div class="card">
+  <h2>1. 203 vs 300 DPI Thermal Carbon Wax Pooling &amp; 3mm Chamfer Hollowing Formula</h2>
+  <p style="font-size:14px;color:var(--mu)">Formula: <code>A_hollow_saved = max(0, W - 2c) &times; max(0, H - 2c)</code> where <code>c = 3.0 mm</code> boundary chamfer preserves outer tattoo registration while dropping thermal bar heat saturation.</p>
+  <div class="grid">
+    <div><label for="cw">Dark Cavity Width (mm)</label><input id="cw" type="number" min="1" max="120" step="0.5" value="18"></div>
+    <div><label for="ch">Dark Cavity Height (mm)</label><input id="ch" type="number" min="1" max="120" step="0.5" value="24"></div>
+    <div><label for="gap">Adjacent Line Gap (mm)</label><input id="gap" type="number" min="0.1" max="5" step="0.05" value="0.45"></div>
+    <div><label for="hw">Stencil Printer Hardware</label>
+      <select id="hw">
+        <option value="dpi203">Phomemo M08F / OZER (203 DPI)</option>
+        <option value="dpi300">Brother PocketJet PJ-883 (300 DPI)</option>
+        <option value="ecotank">Epson EcoTank Piezo Inkjet</option>
+      </select>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="stat"><span>Gross Black Melt Area</span><b id="outGross">432.0 mm&sup2;</b></div>
+    <div class="stat"><span>3mm Chamfer Heat Drop</span><b id="outDrop">-50% thermal load</b></div>
+    <div class="stat"><span>Unhollowed Verdict</span><b id="outVerdict" style="color:var(--er)">SMEAR / WAX POOL RISK</b></div>
+    <div class="stat"><span>Min Safe Gap Target</span><b id="outMinGap">&ge; 0.65 mm required</b></div>
+  </div>
+  <p style="margin:12px 0 0;font-size:14px">Run automated pixel-level smudge diagnostics on your actual stencil file with the <a href="https://www.tattoostencilmakerai.com/thermal-stencil-smudge-checker"><strong>Stencora AI Thermal Stencil Smudge Checker</strong></a> or auto-hollow heavy cover-up blacks in 1 tap with the <a href="https://www.tattoostencilmakerai.com/cover-up-tattoo-stencil-maker"><strong>Cover-Up Tattoo Stencil Maker</strong></a>.</p>
+</div>
+
+<div class="card">
+  <h2>2. Unpaid Procreate Manual Tracing Time &amp; Studio Revenue Loss Estimator</h2>
+  <div class="grid">
+    <div><label for="pw">Complex Pieces / Week</label><input id="pw" type="number" min="1" max="40" value="5"></div>
+    <div><label for="tm">Manual Procreate Trace (min)</label><input id="tm" type="number" min="15" max="240" value="105"></div>
+    <div><label for="hr">Studio Hourly Chair Rate ($ USD)</label><input id="hr" type="number" min="50" max="500" value="150"></div>
+  </div>
+  <div class="grid">
+    <div class="stat"><span>Annual Unpaid Prep</span><b id="outHrs" style="color:var(--wn)">438 hrs / yr</b></div>
+    <div class="stat"><span>Net Hours Reclaimed (30s 1-Bit)</span><b id="outSaved">435 hrs saved</b></div>
+    <div class="stat"><span>Chair-Time Opportunity Value</span><b id="outUsd">$65,313 / yr</b></div>
+  </div>
+  <p style="margin:12px 0 0;font-size:14px">Quote accurate client sessions using the free <a href="https://www.tattoostencilmakerai.com/tattoo-price-calculator"><strong>Tattoo Session Price &amp; Prep Cost Calculator</strong></a>, and export clean Procreate-ready linework in 30s on <a href="https://www.tattoostencilmakerai.com/procreate-tattoo-stencil-maker"><strong>Procreate Tattoo Stencil Maker</strong></a>.</p>
+</div>
+
+<div class="card">
+  <h2>Specialized Execution Stencil Workstations</h2>
+  <ul>
+    <li><a href="https://www.tattoostencilmakerai.com/thermal-stencil-smudge-checker"><strong>Thermal Stencil Smudge &amp; Wax-Pooling Checker</strong></a> — Detect &gt;4.0 mm overheated dark zones and sub-millimeter line bridging before printing on Spirit paper.</li>
+    <li><a href="https://www.tattoostencilmakerai.com/tattoo-price-calculator"><strong>Tattoo Price &amp; Chair-Time Economics Calculator</strong></a> — Transparent session quoting + unpaid prep-hour recovery calculator.</li>
+    <li><a href="https://www.tattoostencilmakerai.com/cover-up-tattoo-stencil-maker"><strong>Cover-Up Tattoo Stencil Maker</strong></a> — 1-tap solid-black cavity hollowing + 4&times;4 limb warp for high-saturation cover-ups.</li>
+    <li><a href="https://www.tattoostencilmakerai.com/procreate-tattoo-stencil-maker"><strong>Procreate Tattoo Stencil Maker</strong></a> — Reference-locked 1-bit contour &amp; 4K cross-hatching export with transparent PNG layers.</li>
+    <li><a href="https://www.tattoostencilmakerai.com/pet-photo-to-tattoo-stencil"><strong>Pet Photo to Tattoo Stencil Converter</strong></a> — Locks wet-nose highlights, corneal catchlights, and directional fur flow.</li>
+    <li><a href="https://www.tattoostencilmakerai.com/lettering-tattoo-stencil-maker"><strong>Lettering Tattoo Stencil Maker</strong></a> &middot; <a href="https://www.tattoostencilmakerai.com/multi-page-tattoo-stencil-splitter"><strong>Multi-Page 5&times;5 Stencil Splitter</strong></a> &middot; <a href="https://www.tattoostencilmakerai.com/tattoo-size-calculator"><strong>Tattoo Size Calculator</strong></a> &middot; <a href="https://www.tattoostencilmakerai.com/thermal-printer-test-page"><strong>1:1 Vector Calibration PDF</strong></a></li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>17-Language Native Studio Tool Matrix</h2>
+  <div class="langs">
+    <div>🇩🇪 <a href="https://www.tattoostencilmakerai.com/de/photo-to-tattoo-stencil"><strong>Deutsch — Tattoo-Vorlagen & Thermodruck-Rechner</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/de">/de</a> &middot; <a href="https://www.tattoostencilmakerai.com/de/tattoo-size-calculator">/de/tattoo-size-calculator</a></span></div>
+    <div>🇪🇸 <a href="https://www.tattoostencilmakerai.com/es/photo-to-tattoo-stencil"><strong>Español — Plantillas para Tatuajes Térmicas 1:1</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/es">/es</a> &middot; <a href="https://www.tattoostencilmakerai.com/es/tattoo-size-calculator">/es/tattoo-size-calculator</a></span></div>
+    <div>🇧🇷 <a href="https://www.tattoostencilmakerai.com/pt-br/photo-to-tattoo-stencil"><strong>Português — Decalque de Tatuagem Térmico 203/300 DPI</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/pt-br">/pt-br</a> &middot; <a href="https://www.tattoostencilmakerai.com/pt-br/tattoo-size-calculator">/pt-br/tattoo-size-calculator</a></span></div>
+    <div>🇫🇷 <a href="https://www.tattoostencilmakerai.com/fr/photo-to-tattoo-stencil"><strong>Français — Pochoir & Calque Tatouage Thermique</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/fr">/fr</a> &middot; <a href="https://www.tattoostencilmakerai.com/fr/tattoo-size-calculator">/fr/tattoo-size-calculator</a></span></div>
+    <div>🇮🇹 <a href="https://www.tattoostencilmakerai.com/it/photo-to-tattoo-stencil"><strong>Italiano — Stencil Tatuaggio Termico 1:1</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/it">/it</a> &middot; <a href="https://www.tattoostencilmakerai.com/it/tattoo-size-calculator">/it/tattoo-size-calculator</a></span></div>
+    <div>🇯🇵 <a href="https://www.tattoostencilmakerai.com/ja/photo-to-tattoo-stencil"><strong>日本語 — 写真から熱転写タトゥーステンシル作成</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/ja">/ja</a> &middot; <a href="https://www.tattoostencilmakerai.com/ja/tattoo-size-calculator">/ja/tattoo-size-calculator</a></span></div>
+    <div>🇰🇷 <a href="https://www.tattoostencilmakerai.com/ko/photo-to-tattoo-stencil"><strong>한국어 — 사진 1:1 열전사 타투 스텐실 변환기</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/ko">/ko</a> &middot; <a href="https://www.tattoostencilmakerai.com/ko/tattoo-size-calculator">/ko/tattoo-size-calculator</a></span></div>
+    <div>🇳🇱 <a href="https://www.tattoostencilmakerai.com/nl/photo-to-tattoo-stencil"><strong>Nederlands — Tattoo Stencil & Thermische Sjabloon</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/nl">/nl</a> &middot; <a href="https://www.tattoostencilmakerai.com/nl/tattoo-size-calculator">/nl/tattoo-size-calculator</a></span></div>
+    <div>🇵🇱 <a href="https://www.tattoostencilmakerai.com/pl/photo-to-tattoo-stencil"><strong>Polski — Kalka & Szablon Tatuażu ze Zdjęcia</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/pl">/pl</a> &middot; <a href="https://www.tattoostencilmakerai.com/pl/tattoo-size-calculator">/pl/tattoo-size-calculator</a></span></div>
+    <div>🇸🇪 <a href="https://www.tattoostencilmakerai.com/sv/photo-to-tattoo-stencil"><strong>Svenska — Tatueringsstencil & Termisk Mall</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/sv">/sv</a> &middot; <a href="https://www.tattoostencilmakerai.com/sv/tattoo-size-calculator">/sv/tattoo-size-calculator</a></span></div>
+    <div>🇹🇷 <a href="https://www.tattoostencilmakerai.com/tr/photo-to-tattoo-stencil"><strong>Türkçe — Fotoğraftan Termal Dövme Şablonu</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/tr">/tr</a> &middot; <a href="https://www.tattoostencilmakerai.com/tr/tattoo-size-calculator">/tr/tattoo-size-calculator</a></span></div>
+    <div>🇷🇺 <a href="https://www.tattoostencilmakerai.com/ru/photo-to-tattoo-stencil"><strong>Русский — Трансферный эскиз тату из фото 1:1</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/ru">/ru</a> &middot; <a href="https://www.tattoostencilmakerai.com/ru/tattoo-size-calculator">/ru/tattoo-size-calculator</a></span></div>
+    <div>🇬🇷 <a href="https://www.tattoostencilmakerai.com/el/photo-to-tattoo-stencil"><strong>Ελληνικά — Θερμικό Στένσιλ Τατουάζ από Φωτογραφία</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/el">/el</a> &middot; <a href="https://www.tattoostencilmakerai.com/el/tattoo-size-calculator">/el/tattoo-size-calculator</a></span></div>
+    <div>🇨🇳 <a href="https://www.tattoostencilmakerai.com/zh/photo-to-tattoo-stencil"><strong>中文 — 照片 1:1 转热敏纹身转印紫稿工作台</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/zh">/zh</a> &middot; <a href="https://www.tattoostencilmakerai.com/zh/tattoo-size-calculator">/zh/tattoo-size-calculator</a></span></div>
+    <div>🇻🇳 <a href="https://www.tattoostencilmakerai.com/vi/photo-to-tattoo-stencil"><strong>Tiếng Việt — Chuyển Ảnh Thành Scan Hình Xăm Nhiệt</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/vi">/vi</a> &middot; <a href="https://www.tattoostencilmakerai.com/vi/tattoo-size-calculator">/vi/tattoo-size-calculator</a></span></div>
+    <div>🇹🇭 <a href="https://www.tattoostencilmakerai.com/th/photo-to-tattoo-stencil"><strong>ไทย — แปลงรูปถ่ายเป็นลายสักลอกลายความร้อน 1:1</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/th">/th</a> &middot; <a href="https://www.tattoostencilmakerai.com/th/tattoo-size-calculator">/th/tattoo-size-calculator</a></span></div>
+    <div>🇮🇳 <a href="https://www.tattoostencilmakerai.com/hi/photo-to-tattoo-stencil"><strong>हिन्दी — फ़ोटो से थर्मल टैटू स्टेंसिल कन्वर्टर</strong></a><br><span style="font-size:12.5px;color:var(--mu)"><a href="https://www.tattoostencilmakerai.com/hi">/hi</a> &middot; <a href="https://www.tattoostencilmakerai.com/hi/tattoo-size-calculator">/hi/tattoo-size-calculator</a></span></div>
+  </div>
+</div>
+
+<footer>MIT Open-Source Tattoo Hardware Lab &middot; <a href="./cover-up-3mm-chamfer-hollowing.html">Cover-Up 3mm Hollowing Study</a> &middot; <a href="./procreate-tracing-cost-benchmark.html">2026 Procreate Cost Benchmark</a> &middot; <a href="https://www.tattoostencilmakerai.com/directory">Full Canonical Directory</a></footer>
+</div>
+<script type="module">
+import { inspectSmudgeRisk, computeTracingLoss } from "./smudge-math.mjs";
+function syncSmudge() {
+  const r = inspectSmudgeRisk(cw.value, ch.value, gap.value, 3.0, hw.value);
+  outGross.textContent = r.grossAreaMm2.toFixed(1) + " mm²";
+  outDrop.textContent = "-" + r.heatReductionPct + "% thermal load";
+  outVerdict.textContent = r.smearRisk ? "SMEAR / WAX POOL RISK" : "CLEAN 1-BIT TRANSFER";
+  outVerdict.style.color = r.smearRisk ? "var(--er)" : "var(--ok)";
+  outMinGap.textContent = "≥ " + r.hw.minGapMm.toFixed(2) + " mm required";
+}
+function syncCost() {
+  const c = computeTracingLoss(pw.value, tm.value, hr.value);
+  outHrs.textContent = c.manualHoursYr + " hrs / yr";
+  outSaved.textContent = c.savedHoursYr + " hrs saved";
+  outUsd.textContent = "$" + c.opportunityValueUsd.toLocaleString("en-US") + " / yr";
+}
+["cw","ch","gap","hw"].forEach((id) => document.getElementById(id).addEventListener("input", syncSmudge));
+["pw","tm","hr"].forEach((id) => document.getElementById(id).addEventListener("input", syncCost));
+syncSmudge(); syncCost();
+</script></body></html>
